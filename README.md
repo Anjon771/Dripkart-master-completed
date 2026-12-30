@@ -1,30 +1,20 @@
-# dripkart
+# Spin Cycle
 
-An Ecommerce application built with Vuejs
+A sneaker shop website where a dirty shoe goes through a washing machine as you scroll. It works on phones and computers.
 
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-## Project setup
-```
-npm install
-```
+## Run it
 
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
+Open `index.html` in a browser. There is nothing to install.
 
-### Compiles and minifies for production
-```
-npm run build
-```
+## Change it
 
-### Lints and fixes files
-```
-npm run lint
-```
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+This is a demo. Orders are not sent anywhere.
 
-### Deploy status
-[![Netlify Status](https://api.netlify.com/api/v1/badges/25d87299-f466-4d4f-9ce4-e83e06f98a85/deploy-status)](https://app.netlify.com/sites/dripkart/deploys)
+## Source
+
+Based on Dripkart. The page, styles and scripts were rewritten; the images come from the original.
